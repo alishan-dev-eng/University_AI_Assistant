@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment secrets
+.env
+backend/.env
+
+# Models and embeddings
+*.model
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Generated data
+backend/data/processed/
+backend/data/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
